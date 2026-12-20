@@ -1,0 +1,7 @@
+{
+  "media_bases": [
+    "https://api.fxtwitter.com",
+    "https://api.fixupx.com",
+    "https://api.vxtwitter.com"
+  ]
+}
